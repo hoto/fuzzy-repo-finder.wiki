@@ -1,3 +1,5 @@
 Demo
 
-[[images/fuzzy-repo-finder-demo-001.png]]
+[[images/001.png]]
+[[images/002.gif]]
+[[images/005.gif]]
